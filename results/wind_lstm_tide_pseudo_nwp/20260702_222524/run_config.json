@@ -1,0 +1,55 @@
+{
+  "wind_csv": "C:\\Users\\18832\\Desktop\\neuralforecast-origin\\dataset\\wind\\wind_history_daily.csv",
+  "nwp_dir": "C:\\Users\\18832\\Desktop\\neuralforecast-origin\\dataset\\wind\\pseudo_nwp_daily_h36_p12_s1",
+  "weather_cols": [
+    "fg10",
+    "d2m",
+    "t2m",
+    "blh",
+    "sp",
+    "ws100",
+    "ws10"
+  ],
+  "history_len": 36,
+  "horizon": 12,
+  "freq": "D",
+  "models": [
+    "LSTM",
+    "TiDE"
+  ],
+  "loss": "mse",
+  "max_steps": 1000,
+  "learning_rate": 0.001,
+  "batch_size": 32,
+  "windows_batch_size": 512,
+  "split_summary": {
+    "train": {
+      "samples": 1049,
+      "fit_rows": 50352,
+      "history_rows": 37764,
+      "future_rows": 12588,
+      "target_rows": 12588,
+      "first_pred_start": "2022-02-06",
+      "last_pred_end": "2024-12-31"
+    },
+    "val": {
+      "samples": 354,
+      "fit_rows": 16992,
+      "history_rows": 12744,
+      "future_rows": 4248,
+      "target_rows": 4248,
+      "first_pred_start": "2025-01-01",
+      "last_pred_end": "2025-12-31"
+    },
+    "test": {
+      "samples": 86,
+      "fit_rows": 4128,
+      "history_rows": 3096,
+      "future_rows": 1032,
+      "target_rows": 1032,
+      "first_pred_start": "2026-01-01",
+      "last_pred_end": "2026-04-07"
+    }
+  },
+  "note": "Weather columns are passed through futr_exog_list over the whole window: observed weather for history and pseudo-NWP for the forecast horizon."
+}

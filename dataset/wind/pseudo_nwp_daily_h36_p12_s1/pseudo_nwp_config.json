@@ -1,0 +1,42 @@
+{
+    "DATA_PATH": "C:\\Users\\18832\\Desktop\\neuralforecast-origin\\dataset\\wind\\wind_history_daily.csv",
+    "DATE_COL": "date",
+    "WEATHER_COLS": [
+        "fg10",
+        "d2m",
+        "t2m",
+        "blh",
+        "sp",
+        "ws100",
+        "ws10"
+    ],
+    "HISTORY_LEN": 36,
+    "PRED_LEN": 12,
+    "STRIDE": 1,
+    "RANDOM_SEED": 2026,
+    "RHO": 0.8,
+    "TRAIN_END_DATE": "2024-12-31",
+    "SIGMA_START": {
+        "fg10": 0.08,
+        "d2m": 0.03,
+        "t2m": 0.03,
+        "blh": 0.1,
+        "sp": 0.02,
+        "ws100": 0.08,
+        "ws10": 0.08
+    },
+    "SIGMA_END": {
+        "fg10": 0.35,
+        "d2m": 0.15,
+        "t2m": 0.15,
+        "blh": 0.4,
+        "sp": 0.1,
+        "ws100": 0.35,
+        "ws10": 0.35
+    },
+    "OUTPUT_DIR": "C:\\Users\\18832\\Desktop\\neuralforecast-origin\\dataset\\wind\\pseudo_nwp_daily_h36_p12_s1",
+    "method": "independent_ar1_lead_time_noise",
+    "SAVE_PLOTS": true,
+    "PLOT_SAMPLE_ID": 0,
+    "PLOT_DPI": 160
+}
